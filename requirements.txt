@@ -1,0 +1,1 @@
+# Zero external dependencies: ebony_joinery_select runs strictly on the Python 3.11 standard library.

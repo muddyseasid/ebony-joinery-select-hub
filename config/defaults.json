@@ -1,0 +1,23 @@
+{
+  "db_path": ":memory:",
+  "mirror_path": null,
+  "radix_buckets": 16,
+  "default_top_k": 5,
+  "default_shard_count": 4,
+  "micro_batch_size": 4,
+  "strict_zone_match": true,
+  "accumulator": {
+    "base_lr": "0.05",
+    "momentum": "0.80",
+    "decay_rate": "0.02",
+    "max_grad_norm": "1.50"
+  },
+  "warp_gate": {
+    "target_moisture_pct": "11.5",
+    "quarantine_moisture_delta": "4.5",
+    "quarantine_spread_limit": "3.5",
+    "drift_alert_threshold": "2.2",
+    "ema_alpha": "0.30",
+    "logit_temperature": "1.0"
+  }
+}
